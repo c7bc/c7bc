@@ -1,14 +1,24 @@
 # Daniel Neri
 
-[Portfolio — danielneri.pro](https://danielneri.pro)
+Desenvolvedor full stack. Trabalho com React, TypeScript, Node.js e Go em produtos, integrações e aplicações web.
 
-**Full Stack Developer · JavaScript, TypeScript, React, Node.js, Go (Golang) and C#**
+![Seleção de projetos no portfólio de Daniel Neri.](docs/preview.webp)
 
-I build web applications across frontend, backend, integrations and infrastructure. I worked as a freelancer from 2023 to 2025 and develop my own products, Zapyflow and Vettano.
+<sub>Seleção de projetos no portfólio de Daniel Neri.</sub>
 
-- **Zapyflow:** CRM and customer service automation. Responsible for frontend, backend and infrastructure.
-- **Vettano:** a multiplayer drawing game undergoing a reboot and redesign, migrating its interface from React to Godot with a 2.5D visual style. I developed the full technical stack, including over 10 Go microservices, additional services in other languages, and infrastructure using Kubernetes, AWS, Cloudflare and Workers. The architecture was designed with the goal of supporting millions of visits and concurrent players.
-- **Education:** studying Systems Analysis and Development at UNIP, with expected completion in 2026.
-- **English:** C1.
+[Portfólio em português](https://www.danielneri.pro/pt) · [Portfolio in English](https://www.danielneri.pro/en)
 
-I'm looking for remote Full Stack development opportunities. Projects and technical details are available in my [portfolio](https://danielneri.pro).
+## Projetos para conhecer
+
+| Projeto | O que você pode revisar |
+| --- | --- |
+| [GeoRank Dashboard](https://github.com/c7bc/georank-dashboard) | Aplicação React para investigar menções a marcas em respostas de IA. |
+| [GeoRank Frontend](https://github.com/c7bc/georank-frontend-portfolio) | Site, i18n e fluxos de conta em Next.js. |
+| [AgroNexus](https://github.com/c7bc/agronexus) | Painel agrícola, formulário tipado e API Go com PostgreSQL. |
+| [Luma](https://github.com/c7bc/luma-buzzvel-frontend-challenge) | Implementação responsiva de um Figma para o desafio da Buzzvel. |
+| [ZapyFlow](https://www.danielneri.pro/pt/work/zapyflow) | Automação de atendimento com agentes, WhatsApp e transferência para a equipe. |
+| [Vettano](https://www.danielneri.pro/pt/work/vettano) | Jogo de desenho multiplayer em redesign, com demonstração do protótipo. |
+
+## Sobre mim
+
+Atuei como freelancer de 2023 a 2025. Estudo Análise e Desenvolvimento de Sistemas na UNIP e uso inglês no nível C1. O [portfólio](https://www.danielneri.pro/pt) reúne as demonstrações e o que implementei em cada projeto.
