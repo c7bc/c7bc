@@ -34,7 +34,7 @@ Full-stack developer building end-to-end products, real-time systems, and AI int
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
-**Also experienced with:** React Native · Angular · Godot · C · Rust · Dart · Cloudflare · NATS
+**Also experienced with:** React Native · Angular · Godot · C · Rust · Dart · MongoDB · SQL · ScyllaDB · Cloudflare · NATS · GRPC
 
 ---
 
