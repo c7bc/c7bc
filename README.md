@@ -1,20 +1,43 @@
 # Daniel Neri
 
-Desenvolvedor full stack. Trabalho com React, TypeScript, Node.js e Go em produtos, integrações e aplicações web.
+Full stack developer building end-to-end products, real-time systems, and AI integrations with **React**, **Next.js**, **TypeScript**, **Node.js**, and **Go**.
 
-[Portfólio em português](https://www.danielneri.pro/pt) · [Portfolio in English](https://www.danielneri.pro/en)
+🌐 [Portfolio (EN)](https://danielneri.pro) · [Portfólio (PT)](https://danielneri.pro) · 💼 [LinkedIn](https://www.linkedin.com/in/daniel-n-51a7b12b3/)) · ✉️ [Email](mailto:nerilogic@gmail.com)
 
-## Projetos para conhecer
+---
 
-| Projeto | O que você pode revisar |
+### Featured Projects
+
+| Project | What you can review |
 | --- | --- |
-| [GeoRank Dashboard](https://github.com/c7bc/georank-dashboard) | Aplicação React para investigar menções a marcas em respostas de IA. |
-| [GeoRank Frontend](https://github.com/c7bc/georank-frontend-portfolio) | Site, i18n e fluxos de conta em Next.js. |
-| [AgroNexus](https://github.com/c7bc/agronexus) | Painel agrícola, formulário tipado e API Go com PostgreSQL. |
-| [Luma](https://github.com/c7bc/luma-buzzvel-frontend-challenge) | Implementação responsiva de um Figma para o desafio da Buzzvel. |
-| [ZapyFlow](https://www.danielneri.pro/pt/work/zapyflow) | Automação de atendimento com agentes, WhatsApp e transferência para a equipe. |
-| [Vettano](https://www.danielneri.pro/pt/work/vettano) | Jogo de desenho multiplayer em redesign, com demonstração do protótipo. |
+| **[GeoRank Dashboard](https://github.com)** | React app for tracking brand mentions across AI responses. |
+| **[GeoRank Frontend](https://github.com)** | Marketing site, i18n, and account flows built with Next.js. |
+| **[AgroNexus](https://github.com)** | Farm management dashboard, typed forms, and a Go API with PostgreSQL. |
+| **[ZapyFlow](https://danielneri.pro)** | Customer support automation with AI agents, WhatsApp integration, and human handoff. |
+| **[Vettano](https://danielneri.pro)** | Multiplayer drawing game currently undergoing a redesign, featuring a prototype demo. |
 
-## Sobre mim
+---
 
-Atuei como freelancer de 2023 a 2025. Estudo Análise e Desenvolvimento de Sistemas na UNIP e uso inglês no nível C1. O [portfólio](https://www.danielneri.pro/pt) reúne as demonstrações e o que implementei em cada projeto.
+### Core Stack
+
+![React](https://shields.io)
+![Next.js](https://shields.io)
+![TypeScript](https://shields.io)
+![JavaScript](https://shields.io)
+![Node.js](https://shields.io)
+![Go](https://shields.io)
+![C#](https://shields.io)
+![Python](https://shields.io)
+![PostgreSQL](https://shields.io)
+![Redis](https://shields.io)
+![Docker](https://shields.io)
+![Kubernetes](https://shields.io)
+![AWS](https://shields.io)
+
+**Also experienced with:** React Native · Angular · Godot · C · Rust · Dart · Cloudflare · NATS
+
+---
+
+### About Me
+
+I worked as a freelance developer from 2023 to 2025. I am currently pursuing a degree in Systems Analysis and Development at UNIP and hold C1-level proficiency in English. My [portfolio](https://danielneri.pro) showcases live demos and my technical contributions to each project.
