@@ -1,6 +1,6 @@
 # Daniel Neri
 
-Full stack developer building end-to-end products, real-time systems, and AI integrations with **React**, **Next.js**, **TypeScript**, **Node.js**, and **Go**.
+Full-stack developer building end-to-end products, real-time systems, and AI integrations with **React**, **Next.js**, **TypeScript**, **Node.js**, and **Go**.
 
 🌐 [Portfolio (EN)](https://danielneri.pro) · [Portfólio (PT)](https://danielneri.pro) · 💼 [LinkedIn](https://linkedin.com) · ✉️ [Email](mailto:nerilogic@gmail.com)
 
@@ -20,19 +20,19 @@ Full stack developer building end-to-end products, real-time systems, and AI int
 
 ### Core Stack
 
-![React](https://shields.io)
-![Next.js](https://shields.io)
-![TypeScript](https://shields.io)
-![JavaScript](https://shields.io)
-![Node.js](https://shields.io)
-![Go](https://shields.io)
-![C#](https://shields.io)
-![Python](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Redis](https://shields.io)
-![Docker](https://shields.io)
-![Kubernetes](https://shields.io)
-![AWS](https://shields.io)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
 **Also experienced with:** React Native · Angular · Godot · C · Rust · Dart · Cloudflare · NATS
 
