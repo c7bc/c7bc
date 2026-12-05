@@ -2,8 +2,6 @@
 
 Desenvolvedor full stack. Trabalho com React, TypeScript, Node.js e Go em produtos, integrações e aplicações web.
 
-![Seleção de projetos no portfólio de Daniel Neri.](docs/preview.webp)
-
 <sub>Seleção de projetos no portfólio de Daniel Neri.</sub>
 
 [Portfólio em português](https://www.danielneri.pro/pt) · [Portfolio in English](https://www.danielneri.pro/en)
