@@ -10,11 +10,10 @@ Full-stack developer building end-to-end products, real-time systems, and AI int
 
 | Project | What you can review |
 | --- | --- |
-| **[GeoRank Dashboard](https://github.com)** | React app for tracking brand mentions across AI responses. |
-| **[GeoRank Frontend](https://github.com)** | Marketing site, i18n, and account flows built with Next.js. |
-| **[AgroNexus](https://github.com)** | Farm management dashboard, typed forms, and a Go API with PostgreSQL. |
-| **[ZapyFlow](https://danielneri.pro)** | Customer support automation with AI agents, WhatsApp integration, and human handoff. |
-| **[Vettano](https://danielneri.pro)** | Multiplayer drawing game currently undergoing a redesign, featuring a prototype demo. |
+| **[GeoRank Dashboard](https://github.com/c7bc/georank-dashboard)** | React app for tracking brand mentions across AI responses. |
+| **[GeoRank Frontend](https://github.com/c7bc/georank-frontend-portfolio)** | Marketing site, i18n, and account flows built with Next.js. |
+| **[ZapyFlow](https://zapyflow.com.br)** | Customer support automation with AI agents, WhatsApp integration, and human handoff. |
+| **[Vettano](https://vettano.com)** | Multiplayer drawing game currently undergoing a redesign, featuring a prototype demo. |
 
 ---
 
