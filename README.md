@@ -2,7 +2,7 @@
 
 Full stack developer building end-to-end products, real-time systems, and AI integrations with **React**, **Next.js**, **TypeScript**, **Node.js**, and **Go**.
 
-🌐 [Portfolio (EN)](https://danielneri.pro) · [Portfólio (PT)](https://danielneri.pro) · 💼 [LinkedIn](https://www.linkedin.com/in/daniel-n-51a7b12b3/)) · ✉️ [Email](mailto:nerilogic@gmail.com)
+🌐 [Portfolio (EN)](https://danielneri.pro) · [Portfólio (PT)](https://danielneri.pro) · 💼 [LinkedIn](https://www.linkedin.com/in/daniel-n-51a7b12b3/) · ✉️ [Email](mailto:nerilogic@gmail.com)
 
 ---
 
@@ -20,19 +20,7 @@ Full stack developer building end-to-end products, real-time systems, and AI int
 
 ### Core Stack
 
-![React](https://shields.io)
-![Next.js](https://shields.io)
-![TypeScript](https://shields.io)
-![JavaScript](https://shields.io)
-![Node.js](https://shields.io)
-![Go](https://shields.io)
-![C#](https://shields.io)
-![Python](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Redis](https://shields.io)
-![Docker](https://shields.io)
-![Kubernetes](https://shields.io)
-![AWS](https://shields.io)
+[![Core Stack](https://skillicons.dev)](https://skillicons.dev)
 
 **Also experienced with:** React Native · Angular · Godot · C · Rust · Dart · Cloudflare · NATS
 
